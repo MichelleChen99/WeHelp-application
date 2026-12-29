@@ -1,0 +1,42 @@
+@media (max-width: 48rem) {
+  body {
+    margin: 2rem 1.5rem;
+  }
+
+  nav ul {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-left: 0;
+    margin-top: 1rem;
+    gap: 2rem;
+  }
+
+  nav li {
+    width: auto;
+  }
+
+  .profile {
+    height: auto;
+  }
+
+  dd {
+    margin-left: 1rem;
+  }
+  .answer {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    height: auto;
+  }
+
+  .others {
+    margin-left: 0;
+    max-height: none;
+    overflow-y: visible;
+  }
+}
+
+@media (max-width: 23rem) {
+  nav ul {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link href="css/style.css" rel="stylesheet" type="text/css" />
+    <link href="css/queries.css" rel="stylesheet" type="text/css" />
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/script.js"></script>
+    <title>WeHelp Application Web</title>
+  </head>
+  <body>
+    <header>
+      <h1>Hello, <span>WeHelp</span>. My name is <span>Michelle</span>.</h1>
+    </header>
+    <main>
+      <nav>
+        <ul>
+          <li>
+            <button
+              type="button"
+              class="nav-btn"
+              data-id="2"
+              title="曾經學過哪些軟體工程相關技術？"
+            >
+              Tech
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-btn"
+              data-id="3"
+              title="如果參與訓練，會怎麼安排時間？"
+            >
+              Time
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-btn"
+              data-id="4"
+              title="分享一件負面情緒經歷，如何處理？"
+            >
+              Distress
+            </button>
+          </li>
+
+          <li>
+            <button
+              type="button"
+              class="nav-btn"
+              data-id="5"
+              title="分享一個申請網頁開發的技術心得？"
+            >
+              Develop
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-btn"
+              data-id="6"
+              title="如何看待 AI 對軟體工程師的影響？"
+            >
+              AI
+            </button>
+          </li>
+          <li>
+            <button
+              type="button"
+              class="nav-btn"
+              data-id="7"
+              title="其他想要對我們說的事情？"
+            >
+              Memo
+            </button>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="answer">
+        <div class="profile">
+          <h3></h3>
+          <p></p>
+          <button
+            type="button"
+            class="back-btn"
+            data-id="1"
+            title="個人簡介和申請動機"
+            hidden
+          >
+            Read More
+          </button>
+        </div>
+        <div class="others">
+          <h3></h3>
+          <div class="others-content"></div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html>
